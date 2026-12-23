@@ -124,7 +124,7 @@ not stored in the repo. Everything else is a plain file under `home/`.
 3. Add the Home Manager channel (use the release that matches your NixOS):
 
    ```bash
-   sudo nix-channel --add https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz home-manager
+   sudo nix-channel --add https://github.com/nix-community/home-manager/archive/release-26.11.tar.gz home-manager
    sudo nix-channel --update
    ```
 
