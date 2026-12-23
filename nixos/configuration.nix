@@ -133,7 +133,10 @@
     memoryPercent = 50;
   };  
 
-  security.polkit.enable = true;
+  security.polkit = {
+    enable = true;
+    enablePkexecWrapper = true;
+  };
 
   services.pipewire = {
     enable = true;
