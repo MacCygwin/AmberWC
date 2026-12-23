@@ -26,6 +26,9 @@
   networking.networkmanager.enable = true;
   networking.firewall.enable = true;
 
+  # Enable Bluetooth
+  hardware.bluetooth.enable = true;
+
   # Set your time zone.
   time.timeZone = "Asia/Singapore";
 
