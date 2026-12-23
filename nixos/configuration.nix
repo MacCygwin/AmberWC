@@ -82,7 +82,6 @@
     wget
     git
     btop
-    fastfetch
     ripgrep
     td
     unzip
@@ -107,7 +106,7 @@
     libnotify
     swayidle
     wlopm                 # screen off on idle (used by swayidle)
-    (writeShellScriptBin "polkit-agent" "exec ${polkit_gnome}/libexec/polkit-gnome-authentication-agent-1")  # password prompts for admin actions; started from labwc autostart
+    (writeShellScriptBin "polkit-agent" "exec ${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1")  # password prompts for admin actions; started from labwc autostart
     poweralertd           # low-battery / plug-in notifications through mako (needs services.upower)
     localsend
     nwg-look              # GTK/Qt theme configurator
