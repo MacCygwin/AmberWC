@@ -13,8 +13,7 @@
 
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
-
-  boot.initrd.luks.devices."FILLIN".device = "/dev/disk/by-uuid/FILLIN";
+  
   networking.hostName = "nixyo"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
